@@ -1,0 +1,19 @@
+[
+    {
+        "id": 28,
+        "nombre": "sandslash",
+        "tipos": [
+            "ground"
+        ],
+        "altura_m": 1.0,
+        "peso_kg": 29.5,
+        "estadisticas": {
+            "hp": 75,
+            "attack": 100,
+            "defense": 110,
+            "special-attack": 45,
+            "special-defense": 55,
+            "speed": 65
+        }
+    }
+]
